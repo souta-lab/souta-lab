@@ -27,14 +27,10 @@ Building across layers — **web apps, AI agents, native graphics, and Linux sys
 
 | Project | What I'm building |
 | :--- | :--- |
-| **[Celtium](https://github.com/souta-lab/facet)** | Experimental **GL-less Vulkan renderer** for Minecraft 1.12.2 / CleanroomMC. Native rendering paths; correctness, compatibility and performance are still being validated. |
-| **[QUEST](https://github.com/souta-lab/quest-pwa)** | Exam-prep PWA for Japan's Common Test: AI-generated questions with independent answer verification, FSRS-based review scheduling, and handwritten memos. Cloudflare Workers + D1. Live at [common-test.s0u7a.net](https://common-test.s0u7a.net/). |
-| **[swayrtc](https://github.com/souta-lab/swayrtc)** | WebRTC remote desktop for Sway. Cross-GPU zero-copy capture (AMD VPP → Intel VA-API encode) at 61 fps, input latency p50 ~19–20 ms. |
-| **[zerocap](https://github.com/souta-lab/zerocap)** | Portable Sway/Wayland capture + H.264 encode with VA-API capability planning — the capture pipeline split out of swayrtc. |
-| **[minecraft-jev-agent](https://github.com/souta-lab/minecraft-jev-agent)** | Embodied Minecraft agent with a **typed decision plane**, verified state transitions, and a Bun / Mineflayer runtime. |
-| **[pi-muse](https://github.com/souta-lab/pi-muse)** | A fork of Pi that runs Meta's **Muse Code** harness interface on Pi's runtime — **Muse Spark** on an open harness. (Archived.) |
-| **[agate-bakasu-susfs](https://github.com/souta-lab/agate-bakasu-susfs)** | **Android/Linux kernel engineering** for the Xiaomi 11T, including a non-GKI SUSFS port. |
-| **[Meltype](https://github.com/yksr-melt/Meltype)** | **Contributor** to an IME that seamlessly mixes Japanese and English input — 9 PRs merged, 44 commits on main. |
+| **[Facet](https://github.com/souta-lab/facet)** | Native **Vulkan 1.3 renderer** for Minecraft 1.12.2 / CleanroomMC — Iris-format shader packs and GPU-driven terrain, built for performance without giving up mod compatibility. |
+| **[Attax](https://github.com/souta-lab/attax)** | **Tetris AI** — measured head-to-head against top engines (Cold Clear 2, Sold Slear). |
+| **[AERO-MoE](https://github.com/souta-lab/aero-moe)** | Hybrid LLM architecture research — Mamba / attention / MoE design with a formal spec, a PyTorch reference implementation, and Colab T4 benchmarks. |
+| **[shell-mcp](https://github.com/souta-lab/shell-mcp)** | Deliberately minimal **Rust MCP server**: one tool (`run_shell`), maximum permissions, Streamable HTTP + OAuth 2.1 / DCR. |
 
 ## 🧰 Tech stack
 
