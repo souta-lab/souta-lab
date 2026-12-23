@@ -117,7 +117,7 @@ Building across layers — **web apps, AI agents, native graphics, and Linux sys
 ## 🤝 Open source & affiliations
 
 - **[Meltype](https://github.com/yksr-melt/Meltype)** — contributor: 9 PRs merged, 44 commits on main.
-- **[RustXNG](https://github.com/sahenjp/RustXNG)** — contributor: 2 fix PRs merged, 2 more in review.
+- **[RustXNG](https://github.com/RustXNG/RustXNG)** — contributor: 4 PRs submitted, 2 merged.
 - **[CleanroomMC](https://github.com/CleanroomMC)** — contributor to Cleanroom and Fugue (PRs in review).
 - **[morsh](https://github.com/fokx/morsh)** — contributor: session-hygiene PR and issue reports upstream.
 - **[nissmick](https://github.com/nissmick)** (Rurines, SNS) — org member; contributor to nissmick-core.
