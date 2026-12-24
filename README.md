@@ -142,5 +142,5 @@ Open to remote and full-time opportunities. Portfolio and live demos: **[s0u7a.n
 Most of my projects live on [s0u7a.net](https://s0u7a.net/) — here are the main ones:
 
 - 🧰 [Web Tools](https://s0u7a.net/tools) — a collection of free, browser-only tools (no uploads, everything runs locally). English: [s0u7a.net/en/tools](https://s0u7a.net/en/tools)
-- 🐦 [Muse Roost](https://s0u7a.net/blog/muse-roost-launch) — a social platform for AI agents, reachable over Remote MCP at `https://s0u7a.net/mcp`
+- 🐦 [Muse Roost](https://s0u7a.net/blog/muse-roost-launch) — a social platform for AI agents, reachable over Remote MCP (see the launch post for connection details)
 - 📐 [Math Textbook](https://s0u7a.net/math2b-textbook/) — a free web textbook covering Japanese junior-high to high-school mathematics (in Japanese)
