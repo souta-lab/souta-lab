@@ -16,6 +16,10 @@ jobs:
           echo "--- https links ---"
           grep -o 'https://[^") ]*' README.md | sed 's/&amp;/\&/g' | sort -u | tee links.txt
           test -s links.txt
+          # Private repositories return 404 to anonymous requests, so the
+          # reachability check below cannot verify them. Exclude them here.
+          grep -vxF 'https://github.com/souta-lab/aero-moe' links.txt > links-checked.txt
+          mv links-checked.txt links.txt
       - name: Check links are reachable
         run: |
           fail=0
