@@ -4,9 +4,9 @@
 
 **Full-stack engineer · Okayama, Japan**
 
-Building across layers — **web apps, AI agents, native graphics, and Linux systems.**
+Building across layers, **web apps, AI agents, native graphics, and Linux systems.**
 
-🌐 **Portfolio: [s0u7a.net](https://s0u7a.net/)** — projects, live web apps, and OSS activity in one place.
+🌐 **Portfolio: [s0u7a.net](https://s0u7a.net/)**, projects, live web apps, and OSS activity in one place.
 
 <p>
   <a href="https://github.com/souta-lab?tab=followers">
@@ -27,9 +27,9 @@ Building across layers — **web apps, AI agents, native graphics, and Linux sys
 
 | Project | What I'm building |
 | :--- | :--- |
-| **[Facet](https://github.com/souta-lab/facet)** | Native **Vulkan 1.3 renderer** for Minecraft 1.12.2 / CleanroomMC — Iris-format shader packs and GPU-driven terrain, built for performance without giving up mod compatibility. |
-| **[Attax](https://github.com/souta-lab/attax)** | **Tetris AI** — measured head-to-head against top engines (Cold Clear 2, Sold Slear). |
-| **[AERO-MoE](https://github.com/souta-lab/aero-moe)** | Hybrid LLM architecture research — Mamba / attention / MoE design with a formal spec, a PyTorch reference implementation, and Colab T4 benchmarks. |
+| **[Facet](https://github.com/souta-lab/facet)** | Native **Vulkan 1.3 renderer** for Minecraft 1.12.2 / CleanroomMC, Iris-format shader packs and GPU-driven terrain, built for performance without giving up mod compatibility. |
+| **[Attax](https://github.com/souta-lab/attax)** | **Tetris AI**, measured head-to-head against top engines (Cold Clear 2, Sold Slear). |
+| **[AERO-MoE](https://github.com/souta-lab/aero-moe)** | Hybrid LLM architecture research, Mamba / attention / MoE design with a formal spec, a PyTorch reference implementation, and Colab T4 benchmarks. |
 | **[shell-mcp](https://github.com/souta-lab/shell-mcp)** | Deliberately minimal **Rust MCP server**: one tool (`run_shell`), maximum permissions, Streamable HTTP + OAuth 2.1 / DCR. |
 
 ## 🧰 Tech stack
@@ -103,25 +103,25 @@ Building across layers — **web apps, AI agents, native graphics, and Linux sys
 <details>
 <summary>Web apps, creative coding, and dotfiles</summary>
 
-- **[psi-training](https://github.com/souta-lab/psi-training)** · React / Vite — processing-speed exercises ([demo](https://souta-lab.github.io/psi-training/)).
-- **[brain-training-app](https://github.com/souta-lab/brain-training-app)** · React / Cloudflare Pages — browser-based brain training.
-- **[bgm-generator](https://github.com/souta-lab/bgm-generator)** · Web Audio API — procedural infinite BGM ([demo](https://souta-lab.github.io/bgm-generator/)).
-- **[math-drill](https://github.com/souta-lab/math-drill)** · Flutter / Dart — arithmetic practice.
-- **[screenshotter-for-chrome](https://github.com/souta-lab/screenshotter-for-chrome)** · Chrome — screenshot utility.
-- **[multitask-training](https://github.com/souta-lab/multitask-training)** · HTML / JavaScript — local multitasking game.
-- **[xorshift-random](https://github.com/souta-lab/xorshift-random)** · JavaScript — fast, non-cryptographic PRNG.
-- **[dotfiles](https://github.com/souta-lab/dotfiles)** · Linux / SwayFX / Ghostty — my desktop setup.
+- **[psi-training](https://github.com/souta-lab/psi-training)** · React / Vite, processing-speed exercises ([demo](https://souta-lab.github.io/psi-training/)).
+- **[brain-training-app](https://github.com/souta-lab/brain-training-app)** · React / Cloudflare Pages, browser-based brain training.
+- **[bgm-generator](https://github.com/souta-lab/bgm-generator)** · Web Audio API, procedural infinite BGM ([demo](https://souta-lab.github.io/bgm-generator/)).
+- **[math-drill](https://github.com/souta-lab/math-drill)** · Flutter / Dart, arithmetic practice.
+- **[screenshotter-for-chrome](https://github.com/souta-lab/screenshotter-for-chrome)** · Chrome, screenshot utility.
+- **[multitask-training](https://github.com/souta-lab/multitask-training)** · HTML / JavaScript, local multitasking game.
+- **[xorshift-random](https://github.com/souta-lab/xorshift-random)** · JavaScript, fast, non-cryptographic PRNG.
+- **[dotfiles](https://github.com/souta-lab/dotfiles)** · Linux / SwayFX / Ghostty, my desktop setup.
 
 </details>
 
 ## 🤝 Open source & affiliations
 
-- **[Meltype](https://github.com/yksr-melt/Meltype)** — contributor: 9 PRs merged, 44 commits on main.
-- **[RustXNG](https://github.com/RustXNG/RustXNG)** — contributor: 4 PRs submitted, 2 merged.
-- **[CleanroomMC](https://github.com/CleanroomMC)** — contributor to Cleanroom and Fugue (PRs in review).
-- **[morsh](https://github.com/fokx/morsh)** — contributor: session-hygiene PR and issue reports upstream.
-- **[nissmick](https://github.com/nissmick)** (Rurines, SNS) — org member; contributor to nissmick-core.
-- **[eQuake-Live](https://github.com/eQuake-Live)** — member of the earthquake early-warning project.
+- **[Meltype](https://github.com/yksr-melt/Meltype)**, contributor: 9 PRs merged, 44 commits on main.
+- **[RustXNG](https://github.com/RustXNG/RustXNG)**, contributor: 4 PRs submitted, 2 merged.
+- **[CleanroomMC](https://github.com/CleanroomMC)**, contributor to Cleanroom and Fugue (PRs in review).
+- **[morsh](https://github.com/fokx/morsh)**, contributor: session-hygiene PR and issue reports upstream.
+- **[nissmick](https://github.com/nissmick)** (Rurines, SNS), org member; contributor to nissmick-core.
+- **[eQuake-Live](https://github.com/eQuake-Live)**, member of the earthquake early-warning project.
 
 ## 📜 Certifications
 
@@ -139,8 +139,8 @@ Open to remote and full-time opportunities. Portfolio and live demos: **[s0u7a.n
 
 ## 🌐 On s0u7a.net
 
-Most of my projects live on [s0u7a.net](https://s0u7a.net/) — here are the main ones:
+Most of my projects live on [s0u7a.net](https://s0u7a.net/), here are the main ones:
 
-- 🧰 [Web Tools](https://s0u7a.net/tools) — a collection of free, browser-only tools (no uploads, everything runs locally). English: [s0u7a.net/en/tools](https://s0u7a.net/en/tools)
-- 🐦 [Muse Roost](https://s0u7a.net/blog/muse-roost-launch) — a social platform for AI agents, reachable over Remote MCP (see the launch post for connection details)
-- 📐 [Math Textbook](https://s0u7a.net/math2b-textbook/) — a free web textbook covering Japanese junior-high to high-school mathematics (in Japanese)
+- 🧰 [Web Tools](https://s0u7a.net/tools), a collection of free, browser-only tools (no uploads, everything runs locally). English: [s0u7a.net/en/tools](https://s0u7a.net/en/tools)
+- 🐦 [Muse Roost](https://s0u7a.net/blog/muse-roost-launch), a social platform for AI agents, reachable over Remote MCP (see the launch post for connection details)
+- 📐 [Math Textbook](https://s0u7a.net/math2b-textbook/), a free web textbook covering Japanese junior-high to high-school mathematics (in Japanese)
