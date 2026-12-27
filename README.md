@@ -29,7 +29,6 @@ Building across layers, **web apps, AI agents, native graphics, and Linux system
 | :--- | :--- |
 | **[Facet](https://github.com/souta-lab/facet)** | Native **Vulkan 1.3 renderer** for Minecraft 1.12.2 / CleanroomMC, Iris-format shader packs and GPU-driven terrain, built for performance without giving up mod compatibility. |
 | **[Attax](https://github.com/souta-lab/attax)** | **Tetris AI**, measured head-to-head against top engines (Cold Clear 2, Sold Slear). |
-| **[AERO-MoE](https://github.com/souta-lab/aero-moe)** | Hybrid LLM architecture research, Mamba / attention / MoE design with a formal spec, a PyTorch reference implementation, and Colab T4 benchmarks. |
 | **[shell-mcp](https://github.com/souta-lab/shell-mcp)** | Deliberately minimal **Rust MCP server**: one tool (`run_shell`), maximum permissions, Streamable HTTP + OAuth 2.1 / DCR. |
 
 ## 🧰 Tech stack
